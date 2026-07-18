@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: es-demo
+  elasticsearch:
+    rest:
+      uris: http://192.168.0.106:9200
+      connection-timeout: 5s
+      read-timeout: 30s
+
+logging:
+  level:
+    com.esdemo: debug
+    org.springframework.data.elasticsearch: debug

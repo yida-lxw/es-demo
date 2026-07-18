@@ -1,0 +1,44 @@
+{
+  "id": {
+    "type": "keyword",
+    "store": true,
+    "norms": false,
+    "doc_values": false
+  },
+  "author": {
+    "type": "text",
+    "fields": {
+      "keyword": {
+        "type": "keyword"
+      }
+    },
+    "analyzer": "hanlp_analyzer",
+    "search_analyzer": "hanlp_analyzer",
+    "store": true,
+    "norms": false
+  },
+  "title": {
+    "type": "text",
+    "fields": {
+      "keyword": {
+        "type": "keyword"
+      }
+    },
+    "analyzer": "hanlp_analyzer",
+    "search_analyzer": "hanlp_analyzer",
+    "store": true,
+    "norms": false
+  },
+  "content": {
+    "type": "text",
+    "fields": {
+      "keyword": {
+        "type": "keyword"
+      }
+    },
+    "analyzer": "hanlp_analyzer",
+    "search_analyzer": "hanlp_analyzer",
+    "store": true,
+    "norms": false
+  }
+}
